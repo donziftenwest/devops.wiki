@@ -244,3 +244,8 @@ salt-run manage.status # Shows both online and offline Minions
 ```
 salt "*" file.contains /etc/hosts.allow "yber"
 ```
+
+## Push or copy file from master to minion:
+```
+salt-cp "*" some_script.py /target-dir/some_script.py
+```
