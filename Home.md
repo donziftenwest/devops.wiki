@@ -238,3 +238,9 @@ salt-run manage.up # Shows what Minions are up
 salt-run manage.down # Shows what Minions are down or not connected
 salt-run manage.status # Shows both online and offline Minions
 ```
+
+## Check if a file on the Salt minions contains a certain string (search file on minions):
+
+```
+salt "*" file.contains /etc/hosts.allow "yber"
+```
