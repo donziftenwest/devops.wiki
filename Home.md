@@ -230,3 +230,8 @@ vm.swappiness:
   sysctl.present:
     - value: 20
 ```
+
+Query Salt in order to find out what Minions are online, offline or maybe even show both
+salt-run manage.up # Shows what Minions are up
+salt-run manage.down # Shows what Minions are down or not connected
+salt-run manage.status # Shows both online and offline Minions
